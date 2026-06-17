@@ -14,7 +14,7 @@ const props = withDefaults(
     maxPlayTime?: number
   }>(),
   {
-    difficulty: 2,
+    difficulty: 5,
     maxTries: 10,
     maxPlayTime: 30,
   },
