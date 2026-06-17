@@ -10,6 +10,7 @@ import CardSwipeGame from './components/CardSwipeGame/index.vue'
 
 <style scoped>
 .app {
+  width: 100%;
   min-height: 100dvh;
   display: flex;
   align-items: center;
